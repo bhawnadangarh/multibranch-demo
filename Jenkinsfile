@@ -3,7 +3,7 @@ pipeline {
 
     stages {
 
-        stage('Checkout') {
+        stage('Checkout feature') {
             steps {
                 echo "Checking out code..."
             }
